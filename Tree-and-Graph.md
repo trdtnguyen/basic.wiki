@@ -31,7 +31,7 @@ public class Tree {
 **Perfect Binary Tree** A perfect binary tree is a binary tree that is both full and complete.
 
 ## Binary Tree Traversal
-** In-Order Traversal**
+**In-Order Traversal**
 ```
 void inOrderTraversal( TreeNode node){
   if (node != NULL){
@@ -41,7 +41,7 @@ void inOrderTraversal( TreeNode node){
   }
 }
 
-** Pre-order Traversal**
+**Pre-order Traversal**
 void preOrderTraversal( TreeNode node){
   if (node != NULL){
     visit(node);
@@ -50,13 +50,13 @@ void preOrderTraversal( TreeNode node){
   }
 }
 ```
-** Post-Order Traversal
+**Post-Order Traversal**
 ```
 void postOrderTraversal( TreeNode node){
   if (node != NULL){
-    visit(node);
     postOrderTraversal(node.left);
     postOrderTraversal(node.right);
+    visit(node);
   }
 }
 ```
