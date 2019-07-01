@@ -9,7 +9,7 @@ A tree is a data structure consists of nodes.
 ## Simple implementation
 ```
 public class Node {
-void* data;
+  void* data;
   public Node[] children;
 } 
 
@@ -29,4 +29,34 @@ public class Tree {
 
 **Full Binary Tree**: A full binary tree is a binary tree which every node has either zero or two children.
 **Perfect Binary Tree** A perfect binary tree is a binary tree that is both full and complete.
-   
+
+## Binary Tree Traversal
+** In-Order Traversal**
+```
+void inOrderTraversal( TreeNode node){
+  if (node != NULL){
+    inOrderTraversal(node.left);
+    visit(node);
+    inOrderTraversal(node.right);
+  }
+}
+
+** Pre-order Traversal**
+void preOrderTraversal( TreeNode node){
+  if (node != NULL){
+    visit(node);
+    preOrderTraversal(node.left);
+    preOrderTraversal(node.right);
+  }
+}
+```
+** Post-Order Traversal
+```
+void postOrderTraversal( TreeNode node){
+  if (node != NULL){
+    visit(node);
+    postOrderTraversal(node.left);
+    postOrderTraversal(node.right);
+  }
+}
+```
