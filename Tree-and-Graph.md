@@ -10,9 +10,19 @@ A tree is a data structure consists of nodes.
 ```
 public class Node {
 void* data;
-public Node[] children;
+  public Node[] children;
 } 
+
 public class Tree {
-public Node root;
+  public Node root;
 }
 ```
+
+## Binary Tree
+**Binary Tree**: A binary tree is a tree which each node has up to two children.
+**Binary Search Tree (BST)**: A BST is a binary tree which each node follow the specific ordering property (descendants, increase).
+**Balanced vs. Unbalanced**: A balanced tree is a tree which each node has its children's height differences up to one level. Two common balanced trees are red-black tree and AVL tree.
+**Complete Binary Tree**: A complete binary tree is a binary tree that every level of the tree is fully filled, except for the last level.
+**Full Binary Tree**: A full binary tree is a binary tree which every node has either zero or two children.
+**Perfect Binary Tree** A perfect binary tree is a binary tree that is both full and complete.
+   
