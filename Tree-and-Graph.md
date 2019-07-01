@@ -40,8 +40,9 @@ void inOrderTraversal( TreeNode node){
     inOrderTraversal(node.right);
   }
 }
-
+```
 **Pre-order Traversal**
+```
 void preOrderTraversal( TreeNode node){
   if (node != NULL){
     visit(node);
