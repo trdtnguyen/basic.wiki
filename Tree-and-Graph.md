@@ -21,13 +21,14 @@ public class Tree {
 ## Binary Tree
 **Binary Tree**: A binary tree is a tree which each node has up to two children.
 
-**Binary Search Tree (BST)**: A BST is a binary tree which each node follow the specific ordering property (descendants, increase).
+**Binary Search Tree (BST)**: A BST is a binary tree which each node follow the specific **ordering** property (descendants, increase).
 
 **Balanced vs. Unbalanced**: A balanced tree is a tree which each node has its children's height differences up to one level. Two common balanced trees are red-black tree and AVL tree.
 
 **Complete Binary Tree**: A complete binary tree is a binary tree that every level of the tree is fully filled, except for the last level.
 
-**Full Binary Tree**: A full binary tree is a binary tree which every node has either zero or two children.
+**Full Binary Tree**: A full binary tree is a binary tree which every node has either zero or two children. In the other words, a full binary tree is a binary tree which nodes have even number of children (0 or 2).
+ 
 **Perfect Binary Tree** A perfect binary tree is a binary tree that is both full and complete.
 
 ## Binary Tree Traversal
