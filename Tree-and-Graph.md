@@ -63,3 +63,13 @@ void postOrderTraversal( TreeNode node){
 }
 ```
 ## Binary Heaps (Min-Heaps and Max-Heaps)
+Min heap is a complete binary tree which node is smaller than its children.
+Max heap is defined similar to min heap but reverse order.
+Min heap has two main functions: insert and extractMin
+
+### Insert: insert from the most right bottom node than swap with the parent until the min-heap properties satisfied.
+### ExtractMin: Search the min value is easy (i.e., the root) but how to remove the min value?
+Step 1: Remove the root.
+Step 2: Swap the root with the last element in the heap (the bottomost righmost element). Then we swap down this element with right or left child until the min-heap propertites are satisfied.
+
+## Tries (Prefix Trees)
