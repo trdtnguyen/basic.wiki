@@ -67,9 +67,59 @@ Min heap is a complete binary tree which node is smaller than its children.
 Max heap is defined similar to min heap but reverse order.
 Min heap has two main functions: insert and extractMin
 
-### Insert: insert from the most right bottom node than swap with the parent until the min-heap properties satisfied.
-### ExtractMin: Search the min value is easy (i.e., the root) but how to remove the min value?
+**Insert:** insert from the most right bottom node than swap with the parent until the min-heap properties satisfied.
+**ExtractMin:** Search the min value is easy (i.e., the root) but how to remove the min value?
 Step 1: Remove the root.
 Step 2: Swap the root with the last element in the heap (the bottomost righmost element). Then we swap down this element with right or left child until the min-heap propertites are satisfied.
 
 ## Tries (Prefix Trees)
+A trie is a variant of a n-ary tree in which characters are stored at each node. Each path down the tree may represent a word.
+The * nodes (null nodes) are marked as a complete word.
+A best used of trie is showing all possible prefix lookups in O(K) time, where K is the length of the string.
+
+# Graphs
+A tree is a connected graph without cycles.
+Connected graph: is a graph which there is a path between every pair of vertices.
+Acyclic graph: is a graph without cycles
+ 
+## Simple implementation
+```
+class Node {
+  public void* data;
+  public Node[] children;
+}
+class Graph {
+  public Node[] nodes;
+}
+```
+
+**Depth-First Search (DFS)**
+```
+void dfsSearch(Node root) {
+  if (root == null) return;
+  visit(root);
+  root.visisted = true;
+  for each Node n in root.adjacent){
+    if (!n.visited) dfsSearch(n);
+  }
+}
+```
+**Breadth-First Search (DFS)**
+```
+void bfsSearch(Node root){
+  Queue queue = new Queue();
+  root.visited = true;
+  queue.enqueue(root);
+  
+  while (!queue.isEmpty()){
+    Node n = queue.dequeue();
+    visit(n);
+    for each node m in n.adjacent {
+       if (!m.visited) {
+          m.visited = true;
+          queue.enqueue(m);
+       }
+    }
+  }
+}
+```
