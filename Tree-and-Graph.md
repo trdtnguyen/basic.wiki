@@ -7,11 +7,11 @@ A tree is a data structure consists of nodes.
 * Each child node has zero or more child nodes. Nodes have zero child nodes is leaf nodes.
 
 ## Simple implementation
-```
+```c++
 public class Node {
   void* data;
   public Node[] children;
-} 
+}
 
 public class Tree {
   public Node root;
@@ -20,6 +20,14 @@ public class Tree {
 
 ## Binary Tree
 **Binary Tree**: A binary tree is a tree which each node has up to two children.
+The Node class for binary tree could be specified as:
+```c++
+public class Node {
+  void* data;
+  public Node left;
+  public Node right;
+}
+```
 
 **Binary Search Tree (BST)**: A BST is a binary tree which each node follow the specific **ordering** property (descendants, increase).
 
@@ -33,7 +41,7 @@ public class Tree {
 
 ## Binary Tree Traversal
 **In-Order Traversal**
-```
+```c++
 void inOrderTraversal( TreeNode node){
   if (node != NULL){
     inOrderTraversal(node.left);
@@ -43,7 +51,7 @@ void inOrderTraversal( TreeNode node){
 }
 ```
 **Pre-order Traversal**
-```
+```c++
 void preOrderTraversal( TreeNode node){
   if (node != NULL){
     visit(node);
@@ -53,7 +61,7 @@ void preOrderTraversal( TreeNode node){
 }
 ```
 **Post-Order Traversal**
-```
+```c++
 void postOrderTraversal( TreeNode node){
   if (node != NULL){
     postOrderTraversal(node.left);
@@ -63,13 +71,16 @@ void postOrderTraversal( TreeNode node){
 }
 ```
 ## Binary Heaps (Min-Heaps and Max-Heaps)
-Min heap is a complete binary tree which node is smaller than its children.
+Min heap is a [complete binary tree](#binary-tree) which node is smaller than its children.
 Max heap is defined similar to min heap but reverse order.
 Min heap has two main functions: insert and extractMin
 
 **Insert:** insert from the most right bottom node than swap with the parent until the min-heap properties satisfied.
+
 **ExtractMin:** Search the min value is easy (i.e., the root) but how to remove the min value?
+
 Step 1: Remove the root.
+
 Step 2: Swap the root with the last element in the heap (the bottomost righmost element). Then we swap down this element with right or left child until the min-heap propertites are satisfied.
 
 ## Tries (Prefix Trees)
@@ -79,11 +90,13 @@ A best used of trie is showing all possible prefix lookups in O(K) time, where K
 
 # Graphs
 A tree is a connected graph without cycles.
-Connected graph: is a graph which there is a path between every pair of vertices.
-Acyclic graph: is a graph without cycles
+
+**Connected graph**: is a graph which there is a path between every pair of vertices.
+
+**Acyclic graph**: is a graph without cycles
  
 ## Simple implementation
-```
+```c++
 class Node {
   public void* data;
   public Node[] children;
@@ -94,7 +107,7 @@ class Graph {
 ```
 
 **Depth-First Search (DFS)**
-```
+```c++
 void dfsSearch(Node root) {
   if (root == null) return;
   visit(root);
@@ -105,7 +118,7 @@ void dfsSearch(Node root) {
 }
 ```
 **Breadth-First Search (DFS)**
-```
+```c++
 void bfsSearch(Node root){
   Queue queue = new Queue();
   root.visited = true;
