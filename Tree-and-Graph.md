@@ -91,11 +91,17 @@ A best used of trie is showing all possible prefix lookups in O(K) time, where K
 # Graphs
 A tree is a connected graph without cycles.
 
+A graph is simply a collection of nodes with edges between them.
+
+Graph can be either directed or undirected.
+
 **Connected graph**: is a graph which there is a path between every pair of vertices.
 
 **Acyclic graph**: is a graph without cycles
- 
-## Simple implementation
+
+## Representing graph
+### Adjacency List
+The most common representation of graph. Each node contains list of its adjacency nodes. A simple implementation of adjacency list is:
 ```c++
 class Node {
   public void* data;
@@ -105,6 +111,21 @@ class Graph {
   public Node[] nodes;
 }
 ```
+Graph data could be store in text file as:
+```
+0: 1
+1: 2
+2: 0, 3
+3: 2
+4: 6
+5: 4
+6: 5
+```
+### Adjacency Matrix
+An adjacency matrix is an NxN boolean matrix, where N is the number of nodes. A `true` value of `matrix[i][j]` indicates there is an edge between vertex `i` and vertex `j`.
+
+## Graph Search
+The most two common way to search a graph is depth-first search and bread-first search.
 
 **Depth-First Search (DFS)**
 ```c++
