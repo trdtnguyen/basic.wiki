@@ -2,7 +2,7 @@ Stack and Queue are data structures commonly used to support in memory operation
 
 # Stack
 * First-in-last-out (FILO) fashion.
-* Primary functions: `push(item)`, `pop()`, `peek()`, 'isEmpty()`.
+* Primary functions: `push(item)`, `pop()`, `peek()`, `isEmpty()`.
 * Searching takes O(N) while insert/delete take O(1)
 
 ```java
