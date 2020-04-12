@@ -67,8 +67,8 @@ One common implementation of linked list is:
 ```c
 struct Node {
   void* data;
-  Node* left;
-  Node* right;
+  Node* next;
+  Node* prev;
 }
 struct List {
   Node* head;
